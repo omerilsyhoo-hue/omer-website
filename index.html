@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Omar Website</title>
+</head>
+<body style="text-align:center; font-family:Arial; transition:0.5s; margin-top:100px;">
+
+    <h1>🔥 Omar is learning Programming 🔥</h1>
+    <h2>🔥 Ömer Programlama Öğreniyor 🔥</h2>
+
+    <p>This is my first website.</p>
+    <p>Bu benim ilk web sitem.</p>
+
+    <button onclick="changeColor()" style="padding:10px 20px; font-size:16px; margin:10px;">
+    Change Background
+    
+    <button onclick="changeColor()" style="padding:10px 20px; font-size:16px; margin:10px;">
+    Arka Planı Değiştir
+
+    <script>
+        function changeColor() {
+            let colors = ["lightblue", "lightgreen", "lightcoral", "khaki", "plum"];
+            let randomIndex = Math.floor(Math.random() * colors.length);
+            document.body.style.backgroundColor = colors[randomIndex];
+        }
+    </script>
+
+</body>
